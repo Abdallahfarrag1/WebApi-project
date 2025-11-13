@@ -1,0 +1,6 @@
+@WebApiITI_HostAddress = http://localhost:5218
+
+GET {{WebApiITI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
